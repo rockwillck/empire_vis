@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<title>Empire Music Visualizer</title>
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<meta name="description" content="" />
+	<link rel="stylesheet" type="text/css" href="style.css" />
+	<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🏙️</text></svg>">
+	<link href="https://api.fontshare.com/v2/css?f[]=outfit@200&display=swap" rel="stylesheet">
+</head>
+<body>
+	<div id="viz">
+		<video autoplay muted loop id="main">
+			<source src="empire.mp4" type="video/mp4">
+		</video>
+	</div>
+	<div id="ui">
+		<p>Just click [Play] for a demo without uploading a file</p>
+		<label class="custom-file-upload" id="inputLabel">
+			<input type="file" id="audio-file" accept="audio/*" onchange="uploaded(this)" />
+			Click to upload file
+		</label>
+		<button onclick="play_song()">Play</button>
+	</div>
+	<script src="app.js"></script>
+</body>
+</html>
